@@ -34,6 +34,13 @@
       ]
     },
     "owner": "atothembs-team",
-    "plugins": ["expo-status-bar"]
+    "plugins": [
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "14312442-acc2-4874-9cb6-490cf5d32ba4"
+      }
+    }
   }
 }
