@@ -46,6 +46,13 @@ export function BoardScreen() {
         >
           <Text style={styles.takeLabel}>Take the last down</Text>
         </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          onPress={() => navigation.navigate("NoticePage")}
+          style={({ pressed }) => [styles.pageBtn, pressed && styles.pressed]}
+        >
+          <Text style={styles.pageLabel}>Open the board</Text>
+        </Pressable>
       </View>
     </View>
   );
@@ -125,6 +132,18 @@ const styles = StyleSheet.create({
   },
   takeLabel: {
     color: theme.onMark,
+    fontSize: 17,
+    fontWeight: "700",
+  },
+  pageBtn: {
+    backgroundColor: theme.card,
+    borderRadius: 14,
+    minHeight: 52,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  pageLabel: {
+    color: theme.mark,
     fontSize: 17,
     fontWeight: "700",
   },
