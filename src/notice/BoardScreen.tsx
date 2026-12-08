@@ -5,7 +5,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { NoticeBoard } from "./NoticeBoard";
 import { pinnedLine } from "./noticeWords";
-import type { NoticeStackParams } from "./RootStack";
+import type { NoticeStackParams } from "./NoticeStack";
 import { theme } from "./theme";
 import { useNoticePin } from "./useNoticePin";
 
@@ -79,7 +79,7 @@ const styles = StyleSheet.create({
   },
   title: {
     flex: 1,
-    color: theme.ink,
+    color: "#FFFFFF",
     fontSize: 22,
     fontWeight: "700",
   },
@@ -95,7 +95,7 @@ const styles = StyleSheet.create({
     fontWeight: "700",
   },
   count: {
-    color: theme.ink,
+    color: "#FFFFFF",
     fontSize: 18,
     fontWeight: "600",
     paddingHorizontal: 20,

@@ -4,7 +4,7 @@ import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { pinnedLine } from "./noticeWords";
-import type { NoticeStackParams } from "./RootStack";
+import type { NoticeStackParams } from "./NoticeStack";
 import { theme } from "./theme";
 import { useNoticePin, type NoticeCard } from "./useNoticePin";
 
@@ -75,7 +75,7 @@ const styles = StyleSheet.create({
   },
   title: {
     flex: 1,
-    color: theme.ink,
+    color: "#FFFFFF",
     fontSize: 22,
     fontWeight: "700",
   },
@@ -91,7 +91,7 @@ const styles = StyleSheet.create({
     fontWeight: "700",
   },
   count: {
-    color: theme.ink,
+    color: "#FFFFFF",
     fontSize: 18,
     fontWeight: "600",
     paddingHorizontal: 20,
@@ -142,7 +142,7 @@ const styles = StyleSheet.create({
     color: theme.ink,
   },
   empty: {
-    color: theme.ink,
+    color: "#FFFFFF",
     fontSize: 16,
     paddingVertical: 12,
   },

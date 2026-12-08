@@ -3,7 +3,7 @@ import { StatusBar } from "expo-status-bar";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
-import { RootStack } from "./src/notice/RootStack";
+import { NoticeStack } from "./src/notice/NoticeStack";
 import { theme } from "./src/notice/theme";
 import { NoticePinProvider } from "./src/notice/useNoticePin";
 
@@ -14,7 +14,7 @@ const navigationTheme = {
     background: theme.field,
     card: theme.field,
     primary: theme.mark,
-    text: theme.ink,
+    text: "#FFFFFF",
     border: theme.board,
     notification: theme.mark,
   },
@@ -26,8 +26,8 @@ export default function App() {
       <SafeAreaProvider>
         <NoticePinProvider>
           <NavigationContainer theme={navigationTheme}>
-            <StatusBar style="dark" />
-            <RootStack />
+            <StatusBar style="light" />
+            <NoticeStack />
           </NavigationContainer>
         </NoticePinProvider>
       </SafeAreaProvider>

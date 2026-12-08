@@ -13,7 +13,7 @@ export type NoticeStackParams = {
 
 const Stack = createNativeStackNavigator<NoticeStackParams>();
 
-export function RootStack() {
+export function NoticeStack() {
   return (
     <Stack.Navigator
       initialRouteName="Board"

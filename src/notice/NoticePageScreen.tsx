@@ -5,7 +5,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { WebView } from "react-native-webview";
 
 import { renderNoticePage } from "./renderNoticePage";
-import type { NoticeStackParams } from "./RootStack";
+import type { NoticeStackParams } from "./NoticeStack";
 import { theme } from "./theme";
 import { useNoticePin } from "./useNoticePin";
 
@@ -55,7 +55,7 @@ const styles = StyleSheet.create({
   },
   title: {
     flex: 1,
-    color: theme.ink,
+    color: "#FFFFFF",
     fontSize: 22,
     fontWeight: "700",
   },

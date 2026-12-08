@@ -27,11 +27,11 @@ export function renderNoticePage(cards: readonly NoticeCard[], pinnedCount: numb
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <style>
-  body { margin: 0; padding: 24px 20px 48px; background: ${theme.field}; color: ${theme.ink}; font-family: sans-serif; }
+  body { margin: 0; padding: 24px 20px 48px; background: ${theme.field}; color: #FFFFFF; font-family: sans-serif; }
   h1 { font-size: 28px; margin: 0 0 8px; }
   .lead { font-size: 16px; margin: 0; }
   ul { list-style: none; padding: 0; margin: 16px 0 0; }
-  li { padding: 12px 0; border-top: 1px solid rgba(6,40,36,0.25); font-size: 18px; font-weight: 700; }
+  li { padding: 12px 0; border-top: 1px solid rgba(255,255,255,0.28); font-size: 18px; font-weight: 700; }
   em { font-style: normal; display: block; margin-top: 2px; color: ${theme.mark}; font-size: 14px; font-weight: 600; }
   .empty { font-size: 16px; }
 </style>

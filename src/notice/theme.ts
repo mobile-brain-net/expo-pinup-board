@@ -1,5 +1,5 @@
 export const theme = {
-  field: "#00CFA5",
+  field: "#000000",
   board: "#009E80",
   mark: "#FF2001",
   card: "#FFFFFF",

@@ -34,7 +34,7 @@ const TENS = [
   "Ninety",
 ] as const;
 
-export function countInWords(count: number): string {
+export function noticeCountInWords(count: number): string {
   const n = Math.max(0, Math.floor(count));
   if (n < SMALL.length) {
     return SMALL[n];
@@ -54,5 +54,5 @@ export function pinnedLine(count: number): string {
   if (count === 1) {
     return "One card pinned";
   }
-  return `${countInWords(count)} cards pinned`;
+  return `${noticeCountInWords(count)} cards pinned`;
 }

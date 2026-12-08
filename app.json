@@ -5,15 +5,15 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "backgroundColor": "#00CFA5",
+    "backgroundColor": "#000000",
     "userInterfaceStyle": "light",
     "android": {
       "package": "app.noticeboard.pin.p3n7qa",
       "versionCode": 1,
-      "backgroundColor": "#00CFA5",
+      "backgroundColor": "#000000",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#00CFA5"
+        "backgroundColor": "#000000"
       },
       "permissions": [
         "android.permission.INTERNET",
@@ -37,6 +37,12 @@
     "plugins": [
       "expo-status-bar"
     ],
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/14312442-acc2-4874-9cb6-490cf5d32ba4"
+    },
     "extra": {
       "eas": {
         "projectId": "14312442-acc2-4874-9cb6-490cf5d32ba4"
